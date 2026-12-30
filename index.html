@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alex Lehman | Video, photography and DJ</title>
+<meta name="description" content="Portfolio of Alex Lehman, a video editor, photographer and DJ studying New Media Communications at Oregon State.">
+<meta property="og:title" content="Alex Lehman">
+<meta property="og:description" content="Video editor, photographer and DJ. New Media Communications student at Oregon State.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://fieronn.github.io/AlexLehman/">
+<meta property="og:image" content="https://fieronn.github.io/AlexLehman/photos/banner.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@6.0.0/400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/opendyslexic@6.0.0/700.css">
+<style>
+:root{color-scheme:dark;--bg:#121317;--ink:#f2f3f5;--mute:#c0c5ce;--hue:#c4a8ff;--line:#3a3d45;--pad:max(5vw,18px)}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font:16px/1.65 OpenDyslexic,system-ui,sans-serif;letter-spacing:-.02em;overflow-x:clip}
+h1,h2,h3{margin:0;line-height:1.3;letter-spacing:-.05em;word-spacing:-.12em;text-wrap:balance}
+h1{font-size:clamp(28px,3.4vw,38px)}h2{font-size:20px}h3{font-size:17px}
+p{margin:0;max-width:64ch}a{color:inherit;text-underline-offset:4px}a:focus-visible,button:focus-visible{outline:3px solid var(--hue);outline-offset:3px}
+.kind,.note{font-size:14px;color:var(--mute)}.note{margin-top:20px}
+
+/* floating menu: a rounded glass bar, current page filled in */
+.top{position:sticky;top:0;z-index:2;height:78px;padding-top:16px;pointer-events:none}
+.top nav{display:flex;gap:4px;width:max-content;margin:auto;padding:5px;border:1px solid #ffffff1f;border-radius:99px;background:#16171ccc;-webkit-backdrop-filter:blur(16px) saturate(1.4);backdrop-filter:blur(16px) saturate(1.4);box-shadow:0 8px 28px #0000006b;pointer-events:auto}
+.top a{display:flex;align-items:center;min-height:44px;padding:0 20px;border-radius:99px;color:#dcdfe5;font-size:15px;text-decoration:none;transition:background .2s,color .2s}
+.top a:hover{background:#ffffff1a;color:#fff}.top a[aria-current]{background:var(--hue);color:#121317}
+
+main{flex:1;width:100%;padding-bottom:40px}main>section,main>article,.about{max-width:1040px;margin:auto;padding:clamp(36px,5vw,64px) 0;width:calc(100% - 2*var(--pad))}
+main>section.first{max-width:none;width:100%;padding:0}
+/* banner runs up behind the top bar and dissolves into the paint background */
+.banner{display:block;width:100%;height:min(clamp(320px,62vh,600px),78vw);margin-top:-78px;object-fit:cover;object-position:54% 46%;--f:linear-gradient(#000 38%,#000000d9 52%,#0000008c 68%,#0000003d 83%,#0000000f 94%,#0000);-webkit-mask-image:var(--f);mask-image:var(--f)}
+.hero{position:relative}.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 52% 58% at 50% 52%,#121317a6,#12131766 55%,#12131700)}
+/* staggered name, centered in the clear part of the banner; opacity lets the wall show through */
+.hero h1{position:absolute;z-index:1;top:78px;bottom:calc(clamp(56px,8vw,120px) - clamp(36px,5vw,64px));left:50%;transform:translateX(-50%);width:max-content;display:flex;flex-direction:column;justify-content:center;opacity:.72;font:400 max(68px,min(12vw,19vh))/.92 "Kaushan Script",cursive;letter-spacing:0;word-spacing:0;color:var(--hue);-webkit-text-stroke:.075em #0b0b0e;paint-order:stroke fill;text-shadow:.02em .035em 0 #0b0b0e}
+.hero h1 span{display:block}.hero h1 span+span{margin-left:1em}.first .about{position:relative;margin-top:calc(-1*clamp(56px,8vw,120px))}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:40px 64px;align-items:start}.about img{display:block;width:100%;height:auto}
+.about p{margin-top:16px}.about .role{font-size:21px;line-height:1.5;color:var(--ink);font-weight:700;margin-top:0}.acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 22px;border:1px solid var(--hue);border-radius:3px;background:var(--hue);color:#121317;font-weight:700;font-size:15px;text-decoration:none}.btn:hover{filter:brightness(1.12)}
+.btn.alt{background:var(--bg);color:var(--hue)}
+dl{grid-column:1/-1;margin:0;border-top:1px solid var(--line)}dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,4fr);gap:4px 32px;padding:14px 0;border-bottom:1px solid var(--line)}dt{font-weight:700}dd{margin:0;color:var(--mute)}
+
+.head{display:grid;grid-template-columns:1fr 1fr;gap:12px 64px;align-items:start;margin-bottom:32px}.head p{color:var(--mute)}
+.work{border-top:1px solid var(--line);margin-top:28px}.work article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:6px 48px;padding:28px 0;border-bottom:1px solid var(--line)}.work .kind{padding-top:4px}.work h2+p,.work h3+p{margin-top:8px}.school{border-bottom:1px solid var(--line)}.school h3{font-size:18px}.school article{border-top:1px solid var(--line);border-bottom:0}
+.group{border-top:1px solid var(--line)}.group:last-of-type{border-bottom:1px solid var(--line)}.group[open]{padding-bottom:14px}.group[open] summary{margin-bottom:8px}
+summary{display:flex;align-items:center;gap:20px;min-height:84px;cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}summary h2{flex:1}summary:hover h2{color:var(--hue)}summary:focus-visible{outline:3px solid var(--hue);outline-offset:3px}
+summary::after{content:"";flex:none;width:9px;height:9px;margin:-5px 6px 0 0;border:solid var(--hue);border-width:0 2px 2px 0;transform:rotate(45deg)}[open]>summary::after{margin-top:5px;transform:rotate(225deg)}
+.count{font-size:14px;color:var(--mute);white-space:nowrap}.peek{display:flex;gap:8px}.peek img{width:56px;height:56px;object-fit:cover}[open]>summary .peek{display:none}
+.folds{max-width:none;text-align:right;margin-bottom:12px}.folds button{min-height:44px;padding:0 4px;border:0;background:none;color:var(--hue);font:700 15px OpenDyslexic,system-ui,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+/* photo outline: black, like the edge on the name */
+.row img,.about img,.vid img{box-shadow:0 0 0 3px #000}.peek img{box-shadow:0 0 0 1px #000}
+.row{display:flex;gap:14px;margin-bottom:14px}.row a{flex:calc(var(--r)*10) 1 0;display:block}.row img{display:block;width:100%;height:auto;aspect-ratio:var(--r);background:var(--line)}.row a:hover img{opacity:.9}.djcta{margin-top:28px}
+.posts{border-top:1px solid var(--line);margin-top:28px}.posts a{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:8px 48px;padding:28px 0;border-bottom:1px solid var(--line);text-decoration:none}.posts a:hover h2{color:var(--hue)}.posts b{display:block;margin-top:8px;color:var(--hue);font-size:15px}
+.feed{margin-top:40px}.feedtop{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px}.feedtop h2{font-size:24px}.feedtop a{display:inline-flex;align-items:center;min-height:44px;color:var(--hue);font-weight:700;font-size:15px}.feed>p{color:var(--mute)}.feed .posts{margin-top:18px}.posts a:hover h3{color:var(--hue)}.when{display:block;margin-top:4px;font-size:14px;color:var(--mute)}
+.posts .vid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);align-items:center}.vid img{display:block;width:100%;height:auto}.vid p{margin-top:12px}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:28px 64px}.ct img{display:block;width:100%;max-width:440px;height:auto;margin-top:28px;box-shadow:0 0 0 3px #000}.ct h1+p{margin-top:12px;color:var(--mute)}.ct h2{margin-top:32px}.ct div>h2:first-child{margin-top:0}.ct ul{margin:10px 0 0;padding:0;list-style:none;border-top:1px solid var(--line)}.ct li{border-bottom:1px solid var(--line)}.ct li a{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:52px;font-weight:700;text-decoration:none}.ct span{font-weight:400;color:var(--hue);text-align:right}.ct li a:hover span{text-decoration:underline;text-underline-offset:4px}
+/* profile pictures: under the label on Work, beside the blog name on Blog */
+.pfp{display:block;flex:none;width:88px;height:88px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #000}.who .pfp{margin-top:14px}.feedtop h2{display:flex;align-items:center;gap:16px;margin-bottom:10px}.feedtop .pfp{width:64px;height:64px}
+.clip{display:block;width:100%;height:auto;aspect-ratio:16/9;margin-top:18px;background:#000;box-shadow:0 0 0 3px #000}
+.out{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:6px}.out a{display:inline-flex;align-items:center;min-height:44px;font-size:15px;font-weight:700}.out a,.head p a,.ct p a{color:var(--hue)}
+
+footer{border-top:1px solid var(--line);padding:0 var(--pad)}footer div{max-width:1040px;margin:auto;min-height:72px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;font-size:14px;color:var(--mute)}
+#onward{display:inline-flex;align-items:center;min-height:44px;color:var(--hue);font-weight:700;font-size:16px}
+
+.box{width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#111214;color:#f4f5f6}.box[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}.box::backdrop{background:#111214}
+.box img{width:100%;height:100%;object-fit:contain;padding:12px 12px 0}.box p{margin:auto;padding:10px 18px 0;text-align:center;font-size:14px}
+.bar{display:flex;justify-content:center;gap:10px;padding:10px}.bar button{min-height:44px;padding:0 18px;border:1px solid #f4f5f6;border-radius:3px;background:none;color:inherit;font:700 15px OpenDyslexic,system-ui,sans-serif;cursor:pointer}.bar button:hover{background:#f4f5f6;color:#111214}.bar button:focus-visible{outline-color:#c4a8ff}
+
+body{position:relative;isolation:isolate}
+
+.paint{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;--m:linear-gradient(90deg,#000,#0000004d max(9%,calc(50% - 500px)),#0000004d min(91%,calc(50% + 500px)),#000);-webkit-mask-image:var(--m);mask-image:var(--m)}
+.paint img{position:absolute;height:auto;opacity:.8}
+
+@media(max-width:820px){.top{height:68px;padding-top:10px}.banner{margin-top:-68px}.top nav{gap:0;padding:4px}.top a{padding:0 clamp(4px,1.5vw,18px);font-size:clamp(10px,3.3vw,15px);letter-spacing:-.09em}
+.about,.head,.ct,.work article,.posts a,.posts .vid{grid-template-columns:minmax(0,1fr)}.about{gap:28px}dl div{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:820px){.who{display:flex;align-items:center;gap:14px;margin-bottom:8px}.who .pfp{order:-1;width:64px;height:64px;margin:3px}.who .kind{padding:0}}
+@media(max-width:680px){summary{gap:12px;min-height:72px}.peek img{width:40px;height:40px}.peek img:nth-child(n+2){display:none}.row{flex-wrap:wrap;gap:14px;margin-bottom:14px}.row a{flex-basis:calc(var(--r)*175px)}}
+</style><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/kaushan-script@6.0.0/400.css"></head><body data-on="about">
+
+<div class="paint" id="paint" aria-hidden="true"></div>
+<header class="top"><div><nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#photos">Photos</a><a href="#dj">DJ</a><a href="#blog">Blog</a><a href="#contact">Contact</a></nav></div></header>
+
+<main id="main">
+<section class="first" data-page="about"><div class="hero"><img class="banner" src="photos/banner.jpg" width="2400" height="1030" alt="Graffiti wall in red, pink and blue with a large heart and the word Limerence"><h1><span>Alex</span> <span>Lehman</span></h1></div>
+<div class="about"><img src="photos/about.jpg" width="1120" height="1400" alt="Alex by a lake, head down, holding the brim of a cap"><div>
+<p class="role">Video Editor, Photographer and DJ. New Media Communications student at Oregon State.</p>
+<p>I’ve been gaming since I was a kid. That's what originally got me into programming and YouTube; then, when I was old enough, I started wanting to make things my own; I set my sights on Robotics. Started in the 5th grade and continued through high school, practicing specifically programming/autonomous. That club was like a second family. I want to give people places where they feel welcome, supported, and able to find a community, just like gaming and robotics were for me.</p>
+<p>I spent my first two years of college in computer science before moving to New Media Communications, so I’m comfortable on both the creative and technical sides of a project. I graduate in December 2027.</p>
+<p>I’m looking for work in content creation, social media or editing, especially with content creators, entertainers, and designers. I’d love a role that could help me see the world and work with a team.</p>
+<div class="acts"><a class="btn" href="#work">See my work</a><a class="btn alt" href="#contact">Contact me</a></div></div>
+<dl>
+<div><dt>Video</dt><dd>DaVinci Resolve, Filmora, Adobe Creative Suite</dd></div>
+<div><dt>Photo</dt><dd>Darktable, event and portrait shooting</dd></div>
+<div><dt>Code</dt><dd>C++, Python, JavaScript, GitHub</dd></div>
+<div><dt>On the mic</dt><dd>Twitch streaming, college radio, and several years as volunteer MC for a high school robotics competition</dd></div>
+<div><dt>Teams</dt><dd>Programming with Global Formula Racing, Oregon State’s Formula Student club</dd></div>
+</dl></div></section>
+
+<section data-page="work" hidden><h1>Selected work</h1><div class="work">
+<article><div class="who"><p class="kind">Brand and YouTube channel</p><img class="pfp" src="photos/pfp-nutmouth.jpg" width="320" height="320" alt="Nutmouth Productions profile picture"></div><div><h2>Nutmouth Productions</h2><p>A comedy gaming channel built around let’s plays and “funtages” that come from playing with friends. What happens when the friend groups' inside joke become a YouTube channel</p><p class="out"><a href="https://www.youtube.com/@Nutmouth" target="_blank" rel="noopener">Watch on YouTube</a><a href="https://nutmouthproductions.tumblr.com/" target="_blank" rel="noopener">Read the blog</a></p></div></article>
+<article><div class="who"><p class="kind">Live</p><img class="pfp" src="photos/pfp-alexlemonn.jpg" width="156" height="156" alt="Alex Lemonn profile picture"></div><div><h2>Streaming</h2><p>Twitch affiliate, streaming on and off. Playing a variety of games and streaming odd and adventurous moments.</p><p class="out"><a href="https://www.twitch.tv/alex_lemonn" target="_blank" rel="noopener">Twitch</a><a href="https://www.youtube.com/@alexlemonn45" target="_blank" rel="noopener">Alex Lemonn on YouTube</a></p></div></article>
+<!-- To add a school project, copy one <article> inside this block. The count updates by itself. -->
+<details class="school"><summary><h2>School projects</h2><span class="count"></span></summary>
+<article><p class="kind">News feature</p><div><h3>The New Town Square</h3><p>How gaming became Gen Z’s main place to hang out. A reported feature on games as a third space, backed by scholarly research.</p></div></article>
+<article><p class="kind">Video and pre-production</p><div><h3>Look Up</h3><p>A two-minute public service spot about resting your eyes from screens with the 20-20-20 rule, planned from the ground up with a full pre-production packet and shot at home.</p><video class="clip" src="video/psa.mp4" poster="video/psa.jpg" width="1280" height="720" controls playsinline preload="none" aria-label="PSA about the 20-20-20 rule for resting your eyes"></video></div></article>
+<article><p class="kind">Screenwriting</p><div><h3>Someone else’s memories</h3><p>Everyone wakes up with another person’s memories. A scene for the first meeting between hero and antagonist, taken through to shooting script and shot list.</p></div></article>
+</details>
+</div></section>
+
+<section data-page="photos" hidden><div class="head"><h1>Photography</h1><p>Since fall 2026 I’ve been shooting and editing with a friend’s photography company, <a href="https://www.instagram.com/kaught_onkam/" target="_blank" rel="noopener">Kaught On Kam</a>: softball games, concerts, college-town parties, portraits and senior photos. I also work as a solo photographer and videographer. See that work and book me at <a href="https://www.instagram.com/lemon_lenzes/" target="_blank" rel="noopener">@lemon_lenzes</a>.</p></div>
+<!-- Each event is one <details class="group">. To add one, copy a block; its count and preview fill in by themselves. -->
+<p class="folds"><button type="button" id="folds">Open all</button></p>
+<details class="group" open><summary><h2>Live music</h2><span class="peek" aria-hidden="true"></span><span class="count"></span></summary>
+<div class="row">
+<a href="photos/0747.jpg" style="--r:1.503"><img src="photos/0747-s.jpg" width="900" height="599" loading="lazy" alt="Crowd singing along under magenta light"></a>
+<a href="photos/0704.jpg" style="--r:0.666"><img src="photos/0704-s.jpg" width="599" height="900" loading="lazy" alt="Bassist in a mask and sunglasses against a red wall"></a>
+<a href="photos/0778.jpg" style="--r:0.667"><img src="photos/0778-s.jpg" width="600" height="900" loading="lazy" alt="Singer with a guitar at the microphone in green light"></a>
+</div>
+<div class="row">
+<a href="photos/0773.jpg" style="--r:0.666"><img src="photos/0773-s.jpg" width="599" height="900" loading="lazy" alt="Band playing a garage under purple light and glowing ceiling decorations"></a>
+<a href="photos/0801.jpg" style="--r:0.601"><img src="photos/0801-s.jpg" width="541" height="900" loading="lazy" alt="Guitarist in an orange vest looking down at a white guitar"></a>
+<a href="photos/0797.jpg" style="--r:1.001"><img src="photos/0797-s.jpg" width="900" height="899" loading="lazy" alt="Close portrait of a musician sticking their tongue out in purple light"></a>
+<a href="photos/0725.jpg" style="--r:0.662"><img src="photos/0725-s.jpg" width="596" height="900" loading="lazy" alt="Guitarist leaning back and grinning in green light"></a>
+</div>
+<div class="row">
+<a href="photos/0726.jpg" style="--r:1.503"><img src="photos/0726-s.jpg" width="900" height="599" loading="lazy" alt="Singer in profile at the microphone, edged in green light"></a>
+<a href="photos/0766.jpg" style="--r:1.565"><img src="photos/0766-s.jpg" width="900" height="575" loading="lazy" alt="Three guitarists playing in deep red light"></a>
+</div>
+<div class="row">
+<a href="photos/0749.jpg" style="--r:1.604"><img src="photos/0749-s.jpg" width="900" height="561" loading="lazy" alt="Crowd shouting along under red light"></a>
+<a href="photos/0774.jpg" style="--r:0.666"><img src="photos/0774-s.jpg" width="599" height="900" loading="lazy" alt="Two guitarists playing in blue and purple light"></a>
+<a href="photos/0780.jpg" style="--r:0.666"><img src="photos/0780-s.jpg" width="599" height="900" loading="lazy" alt="Guitarist in an orange vest glancing aside in red light"></a>
+</div>
+</details>
+<details class="group"><summary><h2>Portraits</h2><span class="peek" aria-hidden="true"></span><span class="count"></span></summary>
+<div class="row">
+<a href="photos/0865.jpg" style="--r:1.503"><img src="photos/0865-s.jpg" width="900" height="599" loading="lazy" alt="Three friends smiling in a doorway"></a>
+<a href="photos/0692.jpg" style="--r:0.666"><img src="photos/0692-s.jpg" width="599" height="900" loading="lazy" alt="Person with bleached hair in a dark cloak holding a wand, lit from one side"></a>
+<a href="photos/0862.jpg" style="--r:0.720"><img src="photos/0862-s.jpg" width="648" height="900" loading="lazy" alt="Person in a tan jacket smiling in a crowded kitchen"></a>
+</div>
+<div class="row">
+<a href="photos/4776.jpg" style="--r:0.750"><img src="photos/4776-s.jpg" width="675" height="900" loading="lazy" alt="Person leaning on a cinder block wall under a basketball hoop beside a longboard"></a>
+<a href="photos/7600.jpg" style="--r:0.667"><img src="photos/7600-s.jpg" width="600" height="900" loading="lazy" alt="Two friends in glasses hugging under string lights"></a>
+<a href="photos/7592.jpg" style="--r:0.667"><img src="photos/7592-s.jpg" width="600" height="900" loading="lazy" alt="Person in a black cap writing in a small notepad"></a>
+<a href="photos/7434.jpg" style="--r:0.667"><img src="photos/7434-s.jpg" width="600" height="900" loading="lazy" alt="Person in a cap and sunglasses holding up both middle fingers at night"></a>
+</div>
+</details>
+<details class="group"><summary><h2>Parties and dinners</h2><span class="peek" aria-hidden="true"></span><span class="count"></span></summary>
+<div class="row">
+<a href="photos/0686.jpg" style="--r:1.503"><img src="photos/0686-s.jpg" width="900" height="599" loading="lazy" alt="Three friends in wizard school costumes laughing together"></a>
+<a href="photos/0693.jpg" style="--r:1.000"><img src="photos/0693-s.jpg" width="900" height="900" loading="lazy" alt="Person in round glasses and a red bow tie sitting in an armchair"></a>
+<a href="photos/0854.jpg" style="--r:0.666"><img src="photos/0854-s.jpg" width="599" height="900" loading="lazy" alt="Kitchen full of people talking at a party"></a>
+</div>
+<div class="row">
+<a href="photos/0886.jpg" style="--r:1.503"><img src="photos/0886-s.jpg" width="900" height="599" loading="lazy" alt="Friends laughing around a candlelit dinner table"></a>
+<a href="photos/0878.jpg" style="--r:0.712"><img src="photos/0878-s.jpg" width="641" height="900" loading="lazy" alt="Tilted view of a candlelit dinner table"></a>
+<a href="photos/0892.jpg" style="--r:0.666"><img src="photos/0892-s.jpg" width="599" height="900" loading="lazy" alt="Long dinner table seen from one end"></a>
+</div>
+<div class="row">
+<a href="photos/0876.jpg" style="--r:1.503"><img src="photos/0876-s.jpg" width="900" height="599" loading="lazy" alt="Host standing to speak, arms open, beside a dark window"></a>
+<a href="photos/0883.jpg" style="--r:1.503"><img src="photos/0883-s.jpg" width="900" height="599" loading="lazy" alt="Dinner guests passing food by candlelight"></a>
+</div>
+<div class="row">
+<a href="photos/0888.jpg" style="--r:1.503"><img src="photos/0888-s.jpg" width="900" height="599" loading="lazy" alt="Long view across two crowded dinner tables"></a>
+<a href="photos/0871.jpg" style="--r:1.503"><img src="photos/0871-s.jpg" width="900" height="599" loading="lazy" alt="Host standing to speak to a room full of dinner guests"></a>
+</div>
+</details>
+<details class="group"><summary><h2>Close-ups</h2><span class="peek" aria-hidden="true"></span><span class="count"></span></summary>
+<div class="row">
+<a href="photos/7488.jpg" style="--r:1.502"><img src="photos/7488-s.jpg" width="1000" height="666" loading="lazy" alt="Someone in headphones mixing tracks on a laptop in purple light"></a>
+<a href="photos/7355.jpg" style="--r:0.666"><img src="photos/7355-s.jpg" width="666" height="1000" loading="lazy" alt="Black cat with green eyes and white whiskers looking into the lens"></a>
+</div>
+</details>
+<details class="group"><summary><h2>On the road</h2><span class="peek" aria-hidden="true"></span><span class="count"></span></summary>
+<div class="row">
+<a href="photos/0466.jpg" style="--r:1.503"><img src="photos/0466-s.jpg" width="900" height="599" loading="lazy" alt="Sandstone butte under a blue sky"></a>
+<a href="photos/5242.jpg" style="--r:0.750"><img src="photos/5242-s.jpg" width="675" height="900" loading="lazy" alt="Person with arms raised on a footbridge strung with rainbow cords in a misty forest"></a>
+</div>
+<div class="row">
+<a href="photos/0561.jpg" style="--r:1.503"><img src="photos/0561-s.jpg" width="900" height="599" loading="lazy" alt="Red pickup parked beside a field of cattle"></a>
+<a href="photos/0589.jpg" style="--r:1.503"><img src="photos/0589-s.jpg" width="900" height="599" loading="lazy" alt="Trees silhouetted against a red and orange sunset"></a>
+</div>
+</details>
+</section>
+
+<section data-page="dj" hidden><div class="head"><h1>DJ</h1><p>I DJ parties upon request. I have a knack for pop, alt, and indie music, and can mix some EDM when needed. If you need a DJ, you're in the right place.</p></div>
+<div class="row">
+<a href="photos/5901.jpg" style="--r:0.812"><img src="photos/5901-s.jpg" width="812" height="1000" loading="lazy" alt="Two people behind a DJ controller in a garage lit purple"></a>
+<a href="photos/7488.jpg" style="--r:1.502"><img src="photos/7488-s.jpg" width="1000" height="666" loading="lazy" alt="Someone in headphones mixing tracks on a laptop in purple light"></a>
+</div>
+<p class="djcta"><a class="btn" href="#contact">Get in touch</a></p></section>
+
+<section data-page="blog" hidden><h1>Blog</h1>
+<!-- Posts are copied from Tumblr by hand (frames from other sites are blocked here). To add one, copy an <a> row. -->
+<div class="feed"><div class="feedtop"><h2><img class="pfp" src="photos/pfp-nutmouth.jpg" width="320" height="320" alt="">Nutmouth Productions</h2><a href="https://nutmouthproductions.tumblr.com/" target="_blank" rel="noopener">Open the blog</a></div><p>Comedy gaming clips and running jokes from the group. Along with BTS and community posts.</p>
+<div class="posts"><a class="vid" href="https://youtu.be/2JyaXxN3YdA" target="_blank" rel="noopener"><img src="photos/yt-2JyaXxN3YdA.jpg" width="1000" height="562" loading="lazy" alt="Video thumbnail for Overwatch Funny moments #1"><div><h3>Overwatch Funny moments #1</h3><span class="when">December 5, 2026</span><p><b>Watch on YouTube</b></p></div></a>
+<a class="vid" href="https://youtu.be/C39FMEBi_n0" target="_blank" rel="noopener"><img src="photos/helldivers.jpg" width="1000" height="562" loading="lazy" alt="Video thumbnail for Helldivers 2 Funny Moments"><div><h3>Helldivers 2 Funny Moments</h3><span class="when">November 13, 2026</span><p>First official Nutmouth Productions, well…, production!!!<b>Watch on YouTube</b></p></div></a></div></div>
+<div class="feed"><div class="feedtop"><h2><img class="pfp" src="photos/pfp-lemonsqueez.jpg" width="320" height="320" alt="">The Lemon Squeez</h2><a href="https://thelemonsqueez.tumblr.com/" target="_blank" rel="noopener">Open the blog</a></div><p>My personal blog: poems, hobbies, and a general curiosity for the world.</p>
+<div class="posts">
+<a href="https://thelemonsqueez.tumblr.com/post/833076466188206080/split" target="_blank" rel="noopener"><div><h3>Split</h3><span class="when">November 12, 2026</span></div><p>Carving through like a rushing river<br>Pathing scars ever deeper<br>Stretching the void to the world’s end<b>Read on Tumblr</b></p></a>
+<a href="https://thelemonsqueez.tumblr.com/post/832107278278803456/birthday-letter" target="_blank" rel="noopener"><div><h3>Birthday Letter</h3><span class="when">November 1, 2026</span></div><p>A letter to my sister.<b>Read on Tumblr</b></p></a>
+<a href="https://thelemonsqueez.tumblr.com/post/831533822280597504/know" target="_blank" rel="noopener"><div><h3>Know</h3><span class="when">October 26, 2026</span></div><p>They say Write what you know<br>It doesn’t feel like I’ve lived enough, though<br>So where is one to go?<b>Read on Tumblr</b></p></a>
+</div></div></section>
+
+<section data-page="contact" hidden><div class="ct"><div><h1>Contact</h1><p>Need an editor, a photographer or a DJ, or someone who gets gaming audiences? For work and bookings, message me on Instagram at <a href="https://www.instagram.com/lemon_lenzes/" target="_blank" rel="noopener">@lemon_lenzes</a>.</p><img src="photos/contact.jpg" width="1120" height="1400" loading="lazy" alt="Person in an Alaska Aces hockey jersey holding a pink disc in a sunny field"></div>
+<div><h2>Alex</h2><ul><li><a href="https://www.youtube.com/@alexlemonn45" target="_blank" rel="noopener">YouTube <span>Alex Lemonn</span></a></li><li><a href="https://www.twitch.tv/alex_lemonn" target="_blank" rel="noopener">Twitch <span>alex_lemonn</span></a></li><li><a href="https://thelemonsqueez.tumblr.com/" target="_blank" rel="noopener">Blog <span>The Lemon Squeez</span></a></li></ul>
+<h2>Nutmouth Productions</h2><ul><li><a href="https://www.youtube.com/@Nutmouth" target="_blank" rel="noopener">YouTube <span>@Nutmouth</span></a></li><li><a href="https://nutmouthproductions.tumblr.com/" target="_blank" rel="noopener">Blog <span>nutmouthproductions</span></a></li></ul>
+<h2>Solo photography</h2><ul><li><a href="https://www.instagram.com/lemon_lenzes/" target="_blank" rel="noopener">Instagram <span>@lemon_lenzes</span></a></li></ul>
+<h2>Kaught On Kam photography</h2><ul><li><a href="https://www.instagram.com/kaught_onkam/" target="_blank" rel="noopener">Instagram <span>@kaught_onkam</span></a></li></ul></div></div></section>
+</main>
+<footer><div><span>© 2026 Alex Lehman</span><a id="onward" href="#work">Next: Work</a></div></footer>
+<dialog class="box" id="box" aria-label="Photo viewer"><img id="boximg" alt=""><div><p id="boxcap"></p><div class="bar"><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button><button type="button" id="shut">Close</button></div></div></dialog>
+<script>{
+const pages=[...document.querySelectorAll('[data-page]')],nav=[...document.querySelectorAll('.top nav a')],onward=document.getElementById('onward');
+// Background paint: a fresh random scatter on every visit, kept faint behind the text by the mask on .paint
+const wall=document.getElementById('paint'),shapes=['arc','fling','specks','streak','burst','pool'],hues=['red','blue','yellow','pink','green','purple'],visit=Math.random()*1e9|0;let current='',drawn='';
+const paint=name=>{current=name;const W=document.body.clientWidth,H=document.body.offsetHeight,key=name+W+'x'+H;if(key===drawn)return;const same=drawn.startsWith(name+W+'x');drawn=key;
+let s=visit;for(const c of name)s=s*31+c.charCodeAt(0)|0;
+const rnd=()=>{s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+let bag=[],tins=[];const draw=(b,all)=>{if(!b.length)b.push(...all.map(v=>[rnd(),v]).sort((x,y)=>x[0]-y[0]).map(x=>x[1]));return b.pop()};
+const cols=W<700?2:W<1200?3:4,cw=W/cols,rh=W<700?210:270,out=[];
+for(let y=0;y<H;y+=rh)for(let c=0;c<cols;c++){
+const shape=draw(bag,shapes),hue=draw(tins,hues),size=cw*(.75+rnd()*.75)*(shape==='pool'?.55:1),x=(c+.15+rnd()*.7)*cw,cy=y+(.1+rnd()*.8)*rh,spin=rnd()*360|0;
+const i=new Image;i.alt='';i.src=`paint/${shape}-${hue}.webp`;i.style.cssText=`width:${size|0}px;left:${x-size/2|0}px;top:${cy-size/2|0}px;transform:rotate(${spin}deg)`;out.push(i)}
+if(same){while(wall.children.length>out.length)wall.lastChild.remove();wall.append(...out.slice(wall.children.length))}else wall.replaceChildren(...out)};
+new ResizeObserver(()=>current&&paint(current)).observe(document.body);
+const show=()=>{const id=location.hash.slice(1),p=pages.find(x=>x.dataset.page===id)||pages[0],on=p.dataset.page;
+pages.forEach(x=>x.hidden=x!==p);document.body.dataset.on=on;paint(p.dataset.page);
+nav.forEach(a=>a.hash==='#'+on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+const next=nav[nav.findIndex(a=>a.hash==='#'+on)+1];onward.hidden=!next;if(next){onward.href=next.hash;onward.textContent='Next: '+next.textContent}
+scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',show);show();
+}</script>
+<script>{
+let links=[];const $=id=>document.getElementById(id),box=$('box');let at=0;
+const view=i=>{at=(i+links.length)%links.length;const alt=links[at].firstElementChild.alt;$('boximg').src=links[at].href;$('boximg').alt=alt;$('boxcap').textContent=alt};
+document.querySelectorAll('.row a').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();links=[...a.closest('.group,[data-page]').querySelectorAll('.row a')];view(links.indexOf(a));box.showModal()}));
+$('prev').onclick=()=>view(at-1);$('next').onclick=()=>view(at+1);$('shut').onclick=()=>box.close();
+box.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')view(at-1);if(e.key==='ArrowRight')view(at+1)});
+box.addEventListener('close',()=>{$('boximg').removeAttribute('src');links[at].focus()});
+}</script>
+<script>{
+const groups=[...document.querySelectorAll('.group')],btn=document.getElementById('folds');
+groups.forEach(g=>{const p=[...g.querySelectorAll('.row img')];g.querySelector('.count').textContent=p.length+(p.length===1?' photo':' photos');
+g.querySelector('.peek').append(...p.slice(0,3).map(x=>{const i=new Image;i.loading='lazy';i.alt='';i.src=x.getAttribute('src');return i}))});
+const label=()=>btn.textContent=groups.every(g=>g.open)?'Close all':'Open all';
+btn.onclick=()=>{const open=!groups.every(g=>g.open);groups.forEach(g=>g.open=open)};
+groups.forEach(g=>g.addEventListener('toggle',label));label();
+const sch=document.querySelector('.school'),n=sch.querySelectorAll('article').length;sch.querySelector('.count').textContent=n+(n===1?' project':' projects');
+}</script>
+<script>{const quiet=()=>document.querySelectorAll('video').forEach(v=>v.pause());addEventListener('hashchange',quiet);document.querySelector('.school').addEventListener('toggle',quiet)}</script>
+</body></html>
